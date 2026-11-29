@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>Xray iOS Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar glass">
+      <a class="brand" href="/">
+        <span class="brand-mark">X</span>
+        <span><strong>XRAY PANEL</strong><small>NETWORK CONTROL CENTER</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="live-pill"><i></i> داشبورد</span>
+        <button class="avatar" aria-label="پروفایل">A</button>
+      </div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">CONTROL CENTER / OVERVIEW</p>
+        <h1>سلام، خوش آمدی</h1>
+        <p class="muted">وضعیت پنل و پروتکل‌ها را از یکجا مدیریت کن.</p>
+      </div>
+      <div class="date-chip" id="today">امروز</div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card glass">
+        <span class="stat-label">پروتکل‌ها</span>
+        <strong id="protocol-count">۱۰</strong>
+        <span class="stat-foot">قابل مدیریت در پنل</span>
+      </article>
+      <article class="stat-card glass">
+        <span class="stat-label">تنظیم‌شده</span>
+        <strong id="configured-count">۰</strong>
+        <span class="stat-foot">در دیتابیس</span>
+      </article>
+      <article class="stat-card glass">
+        <span class="stat-label">وضعیت دیتابیس</span>
+        <strong class="status-text" id="db-status">در حال بررسی</strong>
+        <span class="stat-foot" id="api-status">اتصال API</span>
+      </article>
+    </section>
+
+    <section class="section-heading">
+      <div><p class="eyebrow">PROTOCOL MANAGEMENT</p><h2>پروتکل‌ها</h2></div>
+      <span class="count-tag">10 SERVICES</span>
+    </section>
+
+    <section id="protocol-grid" class="protocol-grid">
+      <div class="loading glass">در حال دریافت اطلاعات...</div>
+    </section>
+
+    <footer class="footer">
+      <span>XRAY IOS PANEL</span>
+      <span>نسخه آغازین · Railway Ready</span>
+    </footer>
+  </main>
+</body>
+</html>
